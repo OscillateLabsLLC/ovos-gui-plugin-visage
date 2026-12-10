@@ -1,0 +1,283 @@
+{
+ "controlpanel": 1,
+ "id": "visage",
+ "title": "visage.title",
+ "group": "screen",
+ "order": 20,
+ "icon": "controlpanel.svg",
+ "bus": "visage.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "visage.intro"
+  },
+  {
+   "type": "form",
+   "heading": "visage.face",
+   "query": "visage.face.get",
+   "save": {
+    "send": "visage.face.set"
+   },
+   "fields": [
+    {
+     "name": "preset",
+     "label": "visage.preset",
+     "type": "select",
+     "required": true,
+     "hint": "visage.preset.hint",
+     "options": [
+      {
+       "value": "visage",
+       "label": "visage.preset.visage"
+      },
+      {
+       "value": "mark1",
+       "label": "visage.preset.mark1"
+      },
+      {
+       "value": "scanner",
+       "label": "visage.preset.scanner"
+      },
+      {
+       "value": "robot",
+       "label": "visage.preset.robot"
+      },
+      {
+       "value": "retro",
+       "label": "visage.preset.retro"
+      },
+      {
+       "value": "hybrid",
+       "label": "visage.preset.hybrid"
+      },
+      {
+       "value": "camera",
+       "label": "visage.preset.camera"
+      },
+      {
+       "value": "pod",
+       "label": "visage.preset.pod"
+      },
+      {
+       "value": "led",
+       "label": "visage.preset.led"
+      },
+      {
+       "value": "orbit",
+       "label": "visage.preset.orbit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "actions",
+   "actions": [
+    {
+     "label": "visage.picker",
+     "send": "visage.face.picker",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "visage.parts",
+   "advanced": true,
+   "query": "visage.face.get",
+   "save": {
+    "send": "visage.face.set"
+   },
+   "fields": [
+    {
+     "name": "eyes",
+     "label": "visage.eyes",
+     "type": "select",
+     "options": [
+      {
+       "value": "lens",
+       "label": "visage.eyes.lens"
+      },
+      {
+       "value": "ring",
+       "label": "visage.eyes.ring"
+      },
+      {
+       "value": "block",
+       "label": "visage.eyes.block"
+      },
+      {
+       "value": "visor",
+       "label": "visage.eyes.visor"
+      },
+      {
+       "value": "aperture",
+       "label": "visage.eyes.aperture"
+      },
+      {
+       "value": "mono",
+       "label": "visage.eyes.mono"
+      },
+      {
+       "value": "oval",
+       "label": "visage.eyes.oval"
+      },
+      {
+       "value": "pixel",
+       "label": "visage.eyes.pixel"
+      },
+      {
+       "value": "dot",
+       "label": "visage.eyes.dot"
+      }
+     ]
+    },
+    {
+     "name": "mouth",
+     "label": "visage.mouth",
+     "type": "select",
+     "options": [
+      {
+       "value": "outline",
+       "label": "visage.mouth.outline"
+      },
+      {
+       "value": "solid",
+       "label": "visage.mouth.solid"
+      },
+      {
+       "value": "matrix",
+       "label": "visage.mouth.matrix"
+      },
+      {
+       "value": "waveform",
+       "label": "visage.mouth.waveform"
+      },
+      {
+       "value": "bars",
+       "label": "visage.mouth.bars"
+      },
+      {
+       "value": "grille",
+       "label": "visage.mouth.grille"
+      },
+      {
+       "value": "orb",
+       "label": "visage.mouth.orb"
+      },
+      {
+       "value": "none",
+       "label": "visage.mouth.none"
+      }
+     ]
+    },
+    {
+     "name": "backdrop",
+     "label": "visage.backdrop",
+     "type": "select",
+     "options": [
+      {
+       "value": "none",
+       "label": "visage.backdrop.none"
+      },
+      {
+       "value": "mark1",
+       "label": "visage.backdrop.mark1"
+      }
+     ]
+    },
+    {
+     "name": "colours",
+     "label": "visage.colours",
+     "type": "select",
+     "options": [
+      {
+       "value": "visage",
+       "label": "visage.colours.visage"
+      },
+      {
+       "value": "ember",
+       "label": "visage.colours.ember"
+      },
+      {
+       "value": "mint",
+       "label": "visage.colours.mint"
+      },
+      {
+       "value": "rose",
+       "label": "visage.colours.rose"
+      },
+      {
+       "value": "ice",
+       "label": "visage.colours.ice"
+      },
+      {
+       "value": "mark1",
+       "label": "visage.colours.mark1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "visage.window",
+   "advanced": true,
+   "query": "visage.window.get",
+   "save": {
+    "send": "visage.window.set"
+   },
+   "fields": [
+    {
+     "name": "mode",
+     "label": "visage.mode",
+     "type": "select",
+     "hint": "visage.mode.hint",
+     "options": [
+      {
+       "value": "float",
+       "label": "visage.mode.float"
+      },
+      {
+       "value": "desktop",
+       "label": "visage.mode.desktop"
+      },
+      {
+       "value": "kiosk",
+       "label": "visage.mode.kiosk"
+      }
+     ]
+    },
+    {
+     "name": "corner",
+     "label": "visage.corner",
+     "type": "select",
+     "options": [
+      {
+       "value": "topLeft",
+       "label": "visage.corner.topLeft"
+      },
+      {
+       "value": "topRight",
+       "label": "visage.corner.topRight"
+      },
+      {
+       "value": "bottomLeft",
+       "label": "visage.corner.bottomLeft"
+      },
+      {
+       "value": "bottomRight",
+       "label": "visage.corner.bottomRight"
+      }
+     ]
+    },
+    {
+     "name": "peek",
+     "label": "visage.peek",
+     "type": "checkbox",
+     "hint": "visage.peek.hint"
+    }
+   ]
+  }
+ ]
+}
