@@ -59,6 +59,14 @@ Put this block in `mycroft.conf`. All keys are optional. The values below are th
    message bus as `gui.interaction` or `gui.page.focus`, with the session of the connection.
    One worker thread does the emits, so a slow bus does not stop the server.
 
+## Control panel page
+
+The package brings a page for the OVOS control panel (`controlpanel.json`, with its strings in `locale/` and an icon),
+in the Screen group: the face as a whole, then eyes, mouth, backdrop and colours, a button that opens the face picker
+on the device, and, for a computer, where the window sits and whether it peeks. The panel finds it in the installed
+package; nothing of the adapter runs in the panel. The page only sends Visage's own `visage.face.*` and
+`visage.window.*` messages and reads their `.response` answers, so it works whichever protocol Visage speaks.
+
 ## Replay server (no ovos-gui)
 
 Use the replay server to develop Visage without ovos-gui. It uses the same server code as the
