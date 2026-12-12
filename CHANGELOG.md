@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/OscillateLabsLLC/ovos-gui-plugin-visage/compare/ovos-gui-plugin-visage-v1.0.0...ovos-gui-plugin-visage-v1.1.0) (2026-12-12)
+
+
+### Features
+
+* a control panel page for Visage's face and window ([0551e9e](https://github.com/OscillateLabsLLC/ovos-gui-plugin-visage/commit/0551e9e3c5c0a1304caa2d9302dad82f078a4aaf))
+
 ## [1.0.0](https://github.com/OscillateLabsLLC/ovos-gui-plugin-visage/compare/ovos-gui-plugin-visage-v0.1.0...ovos-gui-plugin-visage-v1.0.0) (2026-12-12)
 
 
