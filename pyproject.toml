@@ -25,6 +25,9 @@ ovos-gui-plugin-visage = "ovos_gui_plugin_visage:VisageGUIPlugin"
 [tool.setuptools]
 packages = ["ovos_gui_plugin_visage"]
 
+[tool.setuptools.package-data]
+ovos_gui_plugin_visage = ["controlpanel.json", "controlpanel.svg", "locale/*/controlpanel.json"]
+
 [tool.setuptools.dynamic]
 version = { attr = "ovos_gui_plugin_visage.version.__version__" }
 
