@@ -9,7 +9,7 @@ description = "OVOS GUI-1 adapter plugin that relays ovos-gui to the Visage clie
 readme = "README.md"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Oscillate Labs LLC", email = "mike@oscillatelabs.net" }]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = [
     "ovos-plugin-manager",
     "ovos-utils",
